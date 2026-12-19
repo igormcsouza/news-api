@@ -3,6 +3,6 @@ uvicorn==0.15.0
 GoogleNews==1.6.14
 
 # Test packages
-pytest==6.2.5
+pytest==8.4.2
 flake8==7.3.0
 requests
